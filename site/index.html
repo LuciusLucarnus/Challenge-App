@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duell: Challenges mit Freunden übers Jahr</title>
+  <meta name="description" content="Duell macht aus guten Vorsätzen eine Jahres-Challenge mit Freunden. Ziele setzen, jeden Tag eintragen, Beweis anhängen und am Ende den Rückblick teilen. Der Kern ist kostenlos, ohne Konto und ohne Server. Die App ist noch in Entwicklung.">
+  <meta name="theme-color" content="#0A0B0D">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Duell">
+  <meta property="og:title" content="Duell: Challenges mit Freunden übers Jahr">
+  <meta property="og:description" content="Ziele setzen, jeden Tag eintragen, am Ende steht der Einsatz. Der Kern ist kostenlos, ohne Konto und ohne Server. Noch in Entwicklung.">
+  <meta property="og:image" content="assets/og.webp">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="315">
+  <meta property="og:image:alt" content="Duell: Challenges mit Freunden. Ein ganzes Jahr lang. Kostenlos, ohne Konto, ohne Server.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" as="image" href="assets/screens/home-dark.avif" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Logo: Der aktuelle Mark steht einmal in #app-mark. Für ein neues Logo nur dieses Symbol und favicon.svg tauschen. -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="app-mark" viewBox="0 0 30 30">
+      <rect width="30" height="30" rx="9" fill="#C6F432"/>
+      <path transform="translate(3 3)" d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" fill="#0A0B0D"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 20 20">
+      <path d="M4.2 10.6l3.8 3.8 7.8-8.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="shell header-bar">
+      <a class="brand" href="#start" aria-label="Duell, zum Seitenanfang">
+        <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true"><use href="#app-mark"/></svg>
+        <span class="brand-name">DUELL</span>
+      </a>
+      <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>In Entwicklung</span>
+      <nav class="desktop-nav" aria-label="Hauptnavigation">
+        <a href="#ablauf">Ablauf</a>
+        <a href="#funktionen">Funktionen</a>
+        <a href="#film">Film</a>
+        <a href="#vorlagen">Vorlagen</a>
+        <a href="#preis">Preis</a>
+        <a href="#privatsphaere">Privatsphäre</a>
+      </nav>
+      <details class="mobile-menu">
+        <summary>Menü</summary>
+        <nav aria-label="Hauptnavigation mobil">
+          <a href="#ablauf">Ablauf</a>
+          <a href="#funktionen">Funktionen</a>
+          <a href="#film">Film</a>
+          <a href="#vorlagen">Vorlagen</a>
+          <a href="#preis">Preis</a>
+          <a href="#privatsphaere">Privatsphäre</a>
+          <a href="#stand">Stand</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="start" aria-labelledby="hero-title">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Challenges mit Freunden</p>
+          <h1 id="hero-title">Challenges mit Freunden.<span>Ein ganzes Jahr lang.</span></h1>
+          <p class="hero-lead">Du wettest mit Freunden, wer sein Ziel durchhält. Duell zählt eure Einträge, Beweise und Serien. Ohne Konto und ohne Server.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ablauf">So funktioniert es</a>
+            <a class="btn btn-ghost" href="#preis">Preise ansehen</a>
+          </div>
+          <ul class="hero-facts" aria-label="Auf einen Blick">
+            <li>In Entwicklung</li>
+            <li>Noch nicht im Store</li>
+            <li>Kern kostenlos</li>
+          </ul>
+        </div>
+        <figure class="hero-figure">
+          <div class="phone phone-hero">
+            <img src="assets/screens/home-dark.avif" width="390" height="844" alt="Startbildschirm von Duell im dunklen Modus: Das Punkte-Duell 100 Punkte am Tag mit Stand 1.750 zu 1.625, 20 Tage Serie und die Tagesaufgaben." fetchpriority="high" decoding="async">
+          </div>
+          <figcaption class="figure-note">Echter Screenshot aus dem Web-Build, dunkler Modus.</figcaption>
+        </figure>
+      </div>
+      <div class="shell">
+        <ul class="fact-strip" aria-label="Was Duell kann">
+          <li>Kopf-an-Kopf</li>
+          <li>Beweise als Foto oder Video</li>
+          <li>Serien</li>
+          <li>Vorlagen</li>
+          <li>Challenge Wrapped</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="ablauf" aria-labelledby="ablauf-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow">01 · Ablauf</p>
+          <h2 id="ablauf-title">So läuft dein Jahr.</h2>
+          <p class="lead">Drei Schritte von der ersten Regel bis zum letzten Eintrag. Alles bleibt dabei auf deinem Gerät.</p>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">01</span>
+            <h3>Ziel setzen.</h3>
+            <p>Wähle eine Art, eine Dauer und einen Einsatz. Lege fest, wie Einträge zählen und ob ein Beweis Pflicht ist.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <h3>Jeden Tag eintragen.</h3>
+            <p>Zahl, Aufgabe oder Tagesclip eintragen und bei Bedarf ein Foto oder Video anhängen. Danach bestätigt oder bezweifelt der andere Spieler den Eintrag.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <h3>Rückblick ansehen.</h3>
+            <p>Am Ende stehen Gewinner und Einsatz fest. Deine Karten in Challenge Wrapped zeigen das Jahr als Bild, das du teilen kannst.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="funktionen" aria-labelledby="funktionen-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow">02 · Funktionen</p>
+          <h2 id="funktionen-title">Alles, was eine Challenge braucht.</h2>
+          <p class="lead">Von der ersten Regel bis zum letzten Eintrag. Hier steht nur, was die App wirklich kann.</p>
+        </header>
+
+        <div class="bento">
+          <article class="feature feature--split span-7">
+            <div class="feature-copy">
+              <p class="feature-tag">Kopf-an-Kopf</p>
+              <h3>Wer liegt vorn?</h3>
+              <p>Zu zweit spielt ihr gegeneinander. In der Gruppe zeigt eine Rangliste, wer vorn liegt. Du siehst Vorsprung, Serie und wer heute schon eingetragen hat.</p>
+            </div>
+            <div class="score" role="img" aria-label="Beispielstand aus der Demo: Du 1.750 Punkte, Max 1.625 Punkte, 125 Punkte Vorsprung, Serie 20 Tage.">
+              <div class="score-row">
+                <div class="score-side">
+                  <div class="score-player"><span class="avatar">L</span>Du</div>
+                  <div class="score-num">1.750</div>
+                  <span class="score-unit">Punkte</span>
+                </div>
+                <div class="score-side score-side--right">
+                  <div class="score-player">Max<span class="avatar avatar--blue">M</span></div>
+                  <div class="score-num score-num--blue">1.625</div>
+                  <span class="score-unit">Punkte</span>
+                </div>
+              </div>
+              <div class="score-bar" aria-hidden="true"><span></span><span></span></div>
+              <p class="score-note">Du liegst vorn mit 125 Punkten Vorsprung und einer Serie von 20 Tagen.</p>
+            </div>
+          </article>
+
+          <article class="feature span-5">
+            <p class="feature-tag feature-tag--blue">Jeden Tag</p>
+            <h3>Eintragen, was heute passiert ist.</h3>
+            <p>Zähler, Bestwert, Checkliste oder Punkte: Jede Challenge zählt so, wie du sie brauchst. Fotos und Videos hängst du als Beweis an, optional oder als Pflicht.</p>
+          </article>
+
+          <article class="feature span-4">
+            <p class="feature-tag feature-tag--gold">Arten</p>
+            <h3>Fünf Arten zu wetten.</h3>
+            <p>Vom täglichen Punkte-Duell bis zum Spar-Ziel. Du legst Regeln, Einheit und Ziel selbst fest.</p>
+            <ul class="chips" aria-label="Challenge-Arten">
+              <li class="chip chip--lime">Punkte-Duell</li>
+              <li class="chip chip--ok">Geld-Rennen</li>
+              <li class="chip chip--gold">Spar-Ziel</li>
+              <li class="chip chip--coral">Strafen-Duell</li>
+              <li class="chip chip--violet">Eigenes Ziel</li>
+            </ul>
+          </article>
+
+          <article class="feature span-4">
+            <p class="feature-tag feature-tag--coral">Serien und Leben</p>
+            <h3>Dranbleiben zahlt sich aus.</h3>
+            <p>Serien zeigen, wer am Stück dranbleibt. Bei Regeln wie kein Training ausfallen lassen kostet jeder Verstoß ein Leben. Wer keine Leben mehr hat, verliert.</p>
+          </article>
+
+          <article class="feature span-4">
+            <p class="feature-tag feature-tag--violet">Miteinander</p>
+            <h3>Bestätigen, zweifeln, reagieren.</h3>
+            <p>Einträge des anderen bestätigst du oder zweifelst sie an. Dazu kommen Reaktionen und ein Feed mit allem aus deinen Challenges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="film" aria-labelledby="film-title">
+      <div class="shell">
+        <div class="film-panel">
+          <div class="film-layout">
+            <div class="film-copy">
+              <p class="eyebrow">03 · Film-Challenge</p>
+              <h2 id="film-title">10 Sekunden am Tag. Am Ende ein Film.</h2>
+              <p class="lead">Jeden Tag nimmst du einen Clip von höchstens 10 Sekunden auf, aus der Challenge oder aus dem Alltag. Die App hängt alle Clips in Datumsreihenfolge aneinander. Tage ohne Clip werden übersprungen und in der Wiedergabe angezeigt.</p>
+              <ul class="film-points">
+                <li>
+                  <svg class="check" aria-hidden="true"><use href="#icon-check"/></svg>
+                  <span><strong>720p ist immer gratis.</strong> Der Standardexport kostet nichts, auch nach einem Jahr nicht.</span>
+                </li>
+                <li>
+                  <svg class="check" aria-hidden="true"><use href="#icon-check"/></svg>
+                  <span><strong>Export und Qualitätsstufen entstehen im Browser.</strong> Die Datei wird auf dem Gerät in Echtzeit erzeugt. Ein Film von 10 Minuten braucht etwa 10 Minuten.</span>
+                </li>
+                <li>
+                  <svg class="check" aria-hidden="true"><use href="#icon-check"/></svg>
+                  <span><strong>Auf dem Handy zeigt die App einen Hinweis.</strong> Dort spielst du den Film ab und teilst einzelne Clips. Der Film-Export läuft in der Browser-Version.</span>
+                </li>
+                <li>
+                  <svg class="check" aria-hidden="true"><use href="#icon-check"/></svg>
+                  <span><strong>Schärfere Stufen lohnen sich nur mit genug Auflösung.</strong> Sind deine Clips kleiner, rechnet der Export hoch und sagt dir das vorher.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="film-visual" aria-hidden="true">
+              <div class="film-stat"><span class="film-big">10</span><span class="film-big-unit">Sekunden pro Tag</span></div>
+              <div class="film-strip">
+                <span style="--tint:rgba(198,244,50,.5)"></span>
+                <span style="--tint:rgba(110,168,255,.5)"></span>
+                <span style="--tint:rgba(255,111,97,.5)"></span>
+                <span style="--tint:rgba(255,196,71,.5)"></span>
+                <span style="--tint:rgba(176,162,255,.5)"></span>
+                <span style="--tint:rgba(79,214,160,.5)"></span>
+                <span style="--tint:rgba(198,244,50,.35)"></span>
+                <span style="--tint:rgba(110,168,255,.35)"></span>
+              </div>
+              <p class="film-caption">365 Tage. Ein Film. Bleibt auf deinem Gerät.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="vorlagen" aria-labelledby="vorlagen-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow">04 · Vorlagen</p>
+          <h2 id="vorlagen-title">Vorlagen, die schon drin sind.</h2>
+          <p class="lead">28 Startvorlagen in sieben Bereichen: Film, Fitness, Lernen, Ordnung, Geld sparen, Social und Digital Detox. Jede Vorlage füllt Tracker, Ziel, Dauer und Beweis vor. Danach änderst du alles.</p>
+        </header>
+
+        <ul class="tpl-grid">
+          <li class="tpl tpl--film">
+            <div class="tpl-top"><span class="tpl-cat">Film</span></div>
+            <h3>10 Sekunden am Tag</h3>
+            <p>Dein Jahr als Film. Jeden Tag ein Clip von höchstens 10 Sekunden, am Ende sind alle Clips dein Film.</p>
+            <p class="tpl-meta">365 Tage · Ziel 365 Clips</p>
+          </li>
+          <li class="tpl tpl--savings">
+            <div class="tpl-top"><span class="tpl-cat">Geld sparen</span></div>
+            <h3>Erster bei 10.000 €</h3>
+            <p>Wer erreicht das Sparziel zuerst? 10.000 € in einem Jahr, Schritt für Schritt.</p>
+            <p class="tpl-meta">365 Tage · Ziel 10.000 €</p>
+          </li>
+          <li class="tpl tpl--fitness">
+            <div class="tpl-top"><span class="tpl-cat">Fitness</span></div>
+            <h3>100 km laufen</h3>
+            <p>100 Kilometer in 90 Tagen sammeln. Jeder Lauf zählt, du trägst die Strecke ein.</p>
+            <p class="tpl-meta">90 Tage · Ziel 100 km</p>
+          </li>
+          <li class="tpl tpl--fitness">
+            <div class="tpl-top"><span class="tpl-cat">Fitness</span></div>
+            <h3>Steigerungs-Challenge</h3>
+            <p>Jeden Tag mehr, kein Tag auslassen. Tag 1 sind 10 Wiederholungen, jeden Tag kommen 10 dazu. Wer zuerst einen Tag auslässt, verliert.</p>
+            <p class="tpl-meta">30 Tage · Seilspringen, +10 pro Tag</p>
+          </li>
+          <li class="tpl tpl--language tpl--wide">
+            <div class="tpl-top"><span class="tpl-cat">Eigene Funktion</span><span class="tpl-demo">Lokale Demo</span></div>
+            <h3>Geheimsprache 2027</h3>
+            <p>Ein Wort pro Tag, 365 Tage lang. Lernt zusammen und haltet die Sprache geheim. Die Wortliste wächst mit der Zeit. Freunde lernen zurzeit in einer lokalen Demo auf demselben Gerät mit.</p>
+            <p class="tpl-meta">365 Wörter · Englisch oder Spanisch</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="wrapped" aria-labelledby="wrapped-title">
+      <div class="shell">
+        <div class="split">
+          <div class="split-copy">
+            <p class="eyebrow">05 · Rückblick</p>
+            <h2 id="wrapped-title">Am Ende des Jahres wird es persönlich.</h2>
+            <p class="lead">Challenge Wrapped zeigt dein Jahr als Kartenfolge: deine Zahl des Jahres, geschaffte Tage, beste Serie, größter Meilenstein und Clips im Film. Mit einem Tipp teilst du die Karten als Bild.</p>
+
+            <div class="premium">
+              <div class="premium-head">
+                <p class="premium-name">Wrapped Premium</p>
+                <p class="premium-price">3 $ <span>einmalig</span></p>
+              </div>
+              <p>Eigene Fotos auf deinen Karten, eigene Farben, mehr Karten und schönere Grafik. Zur Auswahl stehen Limette, Koralle, Ozean, Gold und Violett. Einmalig für diese Challenge, kein Abo.</p>
+            </div>
+          </div>
+          <figure class="split-media wrapped-media">
+            <div class="phone phone-small">
+              <img src="assets/screens/wrapped-light.avif" width="390" height="844" alt="Challenge Wrapped im hellen Modus: Rückblick auf das Strafen-Duell mit der Zahl des Jahres, 59 von 60 geschafften Tagen, 27 Tagen Serie und dem Angebot für Wrapped Premium." loading="lazy" decoding="async">
+            </div>
+            <figcaption class="figure-note">Echter Screenshot aus dem Web-Build, heller Modus.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preis" aria-labelledby="preis-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow">06 · Preis</p>
+          <h2 id="preis-title">Der Kern ist kostenlos.</h2>
+          <p class="lead">Alles, was du für deine Challenge brauchst, kostet nichts. Extras bezahlst du einmal, wenn du sie willst.</p>
+        </header>
+
+        <div class="price-grid">
+          <div class="price-card price-card--core">
+            <div class="price-head">
+              <div>
+                <p class="price-name">Kern</p>
+                <p class="price-amount">0 $<small>für immer</small></p>
+              </div>
+              <p class="price-period">Kein Abo. Keine Werbung.</p>
+            </div>
+            <ul class="price-list">
+              <li><svg class="check" aria-hidden="true"><use href="#icon-check"/></svg><span>Challenges anlegen, Regeln setzen und Einsatz festhalten</span></li>
+              <li><svg class="check" aria-hidden="true"><use href="#icon-check"/></svg><span>Jeden Tag eintragen, bestätigen oder anzweifeln</span></li>
+              <li><svg class="check" aria-hidden="true"><use href="#icon-check"/></svg><span>Beweis-Fotos, Beweis-Videos und Tagesclips</span></li>
+              <li><svg class="check" aria-hidden="true"><use href="#icon-check"/></svg><span>Kopf-an-Kopf, Rangliste, Serien und Leben</span></li>
+              <li><svg class="check" aria-hidden="true"><use href="#icon-check"/></svg><span>Alle 28 Vorlagen und Geheimsprache</span></li>
+              <li><svg class="check" aria-hidden="true"><use href="#icon-check"/></svg><span>Challenge Wrapped und Rückblicke</span></li>
+              <li><svg class="check" aria-hidden="true"><use href="#icon-check"/></svg><span>Jahresfilm ansehen und in 720p exportieren</span></li>
+            </ul>
+          </div>
+
+          <div class="price-card">
+            <h3 class="price-subhead">Einmalige Extras</h3>
+            <ul class="extras">
+              <li class="extra-row extra-row--free">
+                <span class="extra-name">720p <span class="tag-free">Immer gratis</span></span>
+                <span class="extra-desc">Der Standardexport für deinen Jahresfilm.</span>
+                <span class="extra-price">0 $</span>
+              </li>
+              <li class="extra-row">
+                <span class="extra-name">1080p</span>
+                <span class="extra-desc">Einmalig pro Film. Bleibt dauerhaft freigeschaltet.</span>
+                <span class="extra-price">5 $</span>
+              </li>
+              <li class="extra-row">
+                <span class="extra-name">1440p</span>
+                <span class="extra-desc">Einmalig pro Film. Bleibt dauerhaft freigeschaltet.</span>
+                <span class="extra-price">10 $</span>
+              </li>
+              <li class="extra-row">
+                <span class="extra-name">4K</span>
+                <span class="extra-desc">Einmalig pro Film. Bleibt dauerhaft freigeschaltet.</span>
+                <span class="extra-price">20 $</span>
+              </li>
+              <li class="extra-row">
+                <span class="extra-name">Wrapped Premium</span>
+                <span class="extra-desc">Einmalig pro Challenge. Eigene Fotos, Farben und mehr Karten.</span>
+                <span class="extra-price">3 $</span>
+              </li>
+            </ul>
+            <p class="price-note">Preise in US-Dollar, wie in der App. Echte Zahlungen sind noch nicht angeschlossen. Die App simuliert den Kauf derzeit und speichert ihn nur auf deinem Gerät.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privatsphaere" aria-labelledby="privatsphaere-title">
+      <div class="shell">
+        <div class="privacy-layout">
+          <div>
+            <p class="eyebrow">07 · Privatsphäre</p>
+            <h2 id="privatsphaere-title">Alles bleibt auf deinem Gerät.</h2>
+            <p class="lead">Duell hat kein Konto und keinen Server. Niemand sieht deine Einträge außer dir und den Leuten, denen du dein Gerät zeigst.</p>
+            <ul class="facts">
+              <li class="fact"><strong>Kein Konto</strong><span>Kein Login, keine E-Mail.</span></li>
+              <li class="fact"><strong>Kein Server</strong><span>Nichts wird hochgeladen.</span></li>
+              <li class="fact"><strong>Kein Tracking</strong><span>Keine Analyse, keine Profile.</span></li>
+              <li class="fact"><strong>Keine Werbung</strong><span>Keine Anzeigen, keine Abos.</span></li>
+            </ul>
+          </div>
+          <div class="privacy-notes">
+            <div class="privacy-note">
+              <h3>Deine Einträge.</h3>
+              <p>Einträge, Fotos und Videos bleiben lokal auf dem Gerät. Für eine Sicherung exportierst du eine Backup-Datei und liest sie auf einem anderen Gerät wieder ein.</p>
+            </div>
+            <div class="privacy-note">
+              <h3>Deine Gruppe.</h3>
+              <p>Die Freunde-Gruppe ist zurzeit eine lokale Demo. Freunde lernen auf demselben Gerät mit, und der Einlade-Code funktioniert nur dort. Es gibt noch keine Online-Verbindung zwischen Geräten.</p>
+            </div>
+            <div class="privacy-note">
+              <h3>Diese Seite.</h3>
+              <p>Die Landing-Page lädt nur eigene Dateien. Keine externen Skripte, keine externen Schriften, kein Tracking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stand" aria-labelledby="stand-title">
+      <div class="shell">
+        <div class="stand-panel">
+          <p class="eyebrow">08 · Stand</p>
+          <h2 id="stand-title">Noch in Entwicklung.</h2>
+          <p class="lead">Duell ist ein Prototyp und noch nicht im Store. Einen Download-Knopf gibt es deshalb nicht. Die App wird gerade gebaut, und Online-Freunde sowie echte Zahlungen fehlen noch.</p>
+          <p class="stand-screens">Die Screenshots auf dieser Seite stammen aus dem Web-Build der App, aufgenommen bei 390 × 844 Pixeln im dunklen und im hellen Modus.</p>
+          <div class="stand-actions">
+            <a class="btn btn-primary" href="https://github.com/LuciusLucarnus/Challenge-App" rel="noopener noreferrer">Quellcode auf GitHub ansehen</a>
+            <a class="btn btn-ghost" href="#start">Zurück nach oben</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-bar">
+      <a class="brand" href="#start" aria-label="Duell, zum Seitenanfang">
+        <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true"><use href="#app-mark"/></svg>
+        <span class="brand-name">DUELL</span>
+      </a>
+      <p class="footer-meta">Prototyp 0.1 · In Entwicklung · Stand Januar 2027</p>
+      <nav class="footer-nav" aria-label="Fußzeile">
+        <a href="#funktionen">Funktionen</a>
+        <a href="#preis">Preis</a>
+        <a href="#privatsphaere">Privatsphäre</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    const menu = document.querySelector('.mobile-menu');
+    const closeMenu = () => { menu.open = false; };
+    menu.querySelector('nav').addEventListener('click', closeMenu);
+    document.addEventListener('pointerdown', (e) => { if (menu.open && !menu.contains(e.target)) closeMenu(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { closeMenu(); menu.querySelector('summary').focus(); } });
+  </script>
+</body>
+</html>
