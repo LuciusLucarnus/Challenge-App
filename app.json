@@ -36,7 +36,7 @@
         "expo-camera",
         {
           "cameraPermission": "Duell greift auf deine Kamera zu, damit du deinen täglichen Clip aufnehmen kannst.",
-          "microphonePermission": "Duell greift auf dein Mikrofon zu, damit du deinen Clips Ton bekommen.",
+          "microphonePermission": "Duell greift auf dein Mikrofon zu, damit du deine Clips Ton bekommen.",
           "recordAudioAndroid": true
         }
       ],
