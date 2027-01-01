@@ -76,8 +76,8 @@ Commands end with a `Suggested next:` section — suggested follow-up commands, 
 
 ## Feedback
 
-If an Expo tool, CLI, or MCP tool leaves you guessing, forces a workaround, or gives incorrect guidance, offer to send feedback with `npx @expo/agent-cli feedback.`
+If an Expo tool, skill, or doc leaves you guessing, forces a workaround, or gives incorrect guidance, offer to send feedback with `npx @expo/agent-cli feedback`.
 
-Never include secrets or personal data. Show the user the message and get their consent before sending it. If they decline, do not ask again this session.
+Never include secrets or personal data. Show the user the message and get their consent before sending. If they decline, do not ask again this session.
 
 <!-- END EXPO AGENT CLI MANAGED BLOCK -->
