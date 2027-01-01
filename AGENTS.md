@@ -39,45 +39,13 @@ Docs: https://docs.expo.dev/eas/index.md
 For the operations listed below, use `@expo/agent-cli` in place of the equivalent commands elsewhere in this file or in loaded skills. Use `bunx` instead of `npx` when `bun.lock` is present.
 
 - `npx @expo/agent-cli status` â€” the SDK version, the native directories, whether Expo Go can run the app, and suggested next steps
-- `npx @expo/agent-cli install <pkg>` â€” install a package at the version this SDK wants, and report what it changes natively
-- `npx @expo/agent-cli dev --ios` (or `--android` or `--web`) â€” get the app onto a device: it prints the plan, then runs it, and builds only when the project needs a build. Add `--plan` to print the steps without running them
-- If Metro is running when you add a platform-specific file (such as `*.web.ts`) or add, edit, or remove Metro config, run `npx @expo/agent-cli dev:stop` and repeat the original dev or start command before checking the app
-- `npx @expo/agent-cli smoke --ios` (or `--android`) â€” the gate before you are done: the dev server bundles, the app is up, and nothing threw. It also saves a screenshot of the app and prints its path; open it to check what the screen shows
-
-For everything else, run `npx @expo/agent-cli help workflow`: the other commands in order, the exit codes, and the `--json` contract. `npx @expo/agent-cli help <command>` gives the options and examples of one command.
-
-## Expo docs
-
-- `npx @expo/agent-cli docs:search <query>` detects the project's SDK, downloads missing docs, and returns ranked matches with local file paths and line numbers
-- `npx @expo/agent-cli docs:sync` downloads or refreshes the docs without a search
-
-Both commands print the docs root and the selected SDK's API reference directory. Skip other SDKs under `versions/`. Prefer local files over web requests. For `https://docs.expo.dev/<path>.md`, open `<path>.md` under the docs root.
-
-## Devices
-
-Each worktree gets its own device: `dev` and `smoke` create or reuse a simulator or emulator bound to this worktree, and `navigate` and the `runtime:*` commands use that device. Agents in parallel worktrees do not share one.
-Run `npx @expo/agent-cli dev --ios` (or `--android`) before `navigate`, `runtime:reload` or `runtime:stop`, or they refuse with `NO_BOUND_DEVICE` and name the command. Never boot, shut down or delete a simulator named `agent-cli â€¦` yourself, and never kill an emulator instance started with `-read-only`; it may be bound to another worktree.
-
-## Expo skills
-
-For work on Expo apps or Expo Services, start with the `expo-overview` skill. If unavailable, ask the user whether to run `npx @expo/agent-cli agents:setup` to install Expo skills for their user account. Then read any relevant package skills listed below.
-
-<!-- BEGIN EXPO PACKAGE SKILLS -->
-
-## Package skills
-
-No package skills are available.
-
-Run `npx @expo/agent-cli skills:sync` after changing dependencies to refresh this index. Run `npx @expo/agent-cli skills:list` to see available package skills.
-
-<!-- END EXPO PACKAGE SKILLS -->
-
-Commands end with a `Suggested next:` section â€” suggested follow-up commands, not required steps. Run one only if it serves your current goal.
-
-## Feedback
-
-If an Expo tool, CLI, or MCP tool leaves you guessing, forces a workaround, or gives incorrect guidance, offer to send feedback with `npx @expo/agent-cli feedback`.
-
-Never include secrets or personal data. Show the user the message and get their consent before sending it. If they decline, do not ask again this session.
-
-<!-- END EXPO AGENT CLI MANAGED BLOCK -->
+- `npx @expo/agent-cli install <pkg>` â€” install a package at the version this SDK wants, and report what it changes natively. `install --fix` repairs incompatible versions.
+- `npx @expo/agent-cli dev --ib3Ng (+[ÜˆKX[™›ÚYÜˆK]ÙX˜
+H8 %Ù]H\ÛÈH]šXÙNˆ]š[ÈH[‹[ˆ[œÈ][™Z[ÈÛ›HÚ[ˆH›Ú™Xİ™YYÈHZ[ˆYK\[˜Èš[Hİ\ÈÚ]İ][›š[™È[K‚‹HYˆY]›È\È[›š[™ÈÚ[ˆ[İHYH]›Ü›K\ÜXÚYšXÈš[H
+İXÚ\È
+‹ÙX‹Ø
+HÜˆYY]Üˆ™[[İ™HY]›ÈÛÛ™šYË[ˆœ^ËØYÙ[XÛH]œİÜ[™™\X]HÜšYÚ[˜[]ˆÜˆİ\ÛÛ[X[™™Y›Ü™HÚXÚÚ[™ÈH\‚‹Hœ^ËØYÙ[XÛHÛ[ÚÙHKZ[ÜØ
+ÜˆKX[™›ÚY
+H8 %HØ]H™Y›Ü™H[İH\™HÛ™NˆH]ˆÙ\™\ˆ[™\ËH\\È\[™›İ[™È™]Ëˆ][ÛÈØ]™\ÈHØÜ™Y[œÚİÙˆH\[™š[È]È]ÈÜ[ˆ]ÈÚXÚÈÚ]HØÜ™Y[ˆÚİÜË‚‚‘›Üˆ]™\][™È[ÙK[ˆœ^ËØYÙ[XÛH[ÛÜšÙ›İØˆHİ\ˆÛÛ[X[™È[ˆÜ™\‹H^]ÛÙ\Ë[™HKZœÛÛ˜ÛÛ˜Xİˆœ^ËØYÙ[XÛH[ÛÛ[X[™˜Ú]™\ÈHÜ[ÛœÈ[™^[\\ÈÙˆÛ™HÛÛ[X[™‚‚ˆÈÈ^ÈØÜÂ‚‹Hœ^ËØYÙ[XÛHØÜÎœÙX\˜Ú]Y\O˜]XİÈH›Ú™Xİ8 &\ÈÑËİÛ›ØYÈZ\ÜÚ[™ÈØÜË[™™]\›œÈ˜[šÙYX]Ú\ÈÚ]ØØ[š[H]È[™[™H[X™\œË‚‹Hœ^ËØYÙ[XÛHØÜÎœŞ[˜ØİÛ›ØYÈÜˆ™Yœ™\Ú\ÈHØÜÈÚ]İ]HÙX\˜Ú‚‚›İÛÛ[X[™Èš[HØÜÈ›Ûİ[™HÙ[XİYÑø &\ÈTH™Y™\™[˜ÙH\™XİÜKˆÚÚ\İ\ˆÑÜÈ[™\ˆ™\œÚ[ÛœËØˆ™Y™\ˆØØ[š[\Èİ™\ˆÙXˆ™\]Y\İËˆ›ÜˆÎ‹ËÙØÜË™^Ë™]‹Ï]‹›YÜ[ˆ]‹›Y[™\ˆHØÜÈ›Ûİ‚‚ˆÈÈ]šXÙ\Â‚‘XXÚÛÜšİ™YHÙ]È]ÈİÛˆ]šXÙNˆ]˜[™Û[ÚÙXÜ™X]HÜˆ™]\ÙHHÚ[][]ÜˆÜˆ[][]Üˆ›İ[™È\ÈÛÜšİ™YK[™˜]šYØ]X[™H[[YNŠ˜ÛÛ[X[™È\ÙH]]šXÙKˆYÙ[È[ˆ\˜[[ÛÜšİ™Y\ÈÈ›İÚ\™HÛ™K‚”[ˆœ^ËØYÙ[XÛH]ˆKZ[ÜØ
+ÜˆKX[™›ÚY
+H™Y›Ü™H˜]šYØ]X[[YNœ™[ØYÜˆ[[YNœİÜÜˆ^H™Y\ÙHÚ]“×Ğ“ÕS‘ÑU’PÑX[™˜[YHHÛÛ[X[™ˆ™]™\ˆ›ÛİÚ]İÛˆÜˆ[]HHÚ[][]Üˆ˜[YYYÙ[XÛH8 )˜[İ\œÙ[‹[™™]™\ˆÚ[[ˆ[][]Üˆ[œİ[˜ÙHİ\YÚ]\™XY[Û›XÈ]X^H™H›İ[™È[›İ\ˆÛÜšİ™YK‚‚ˆÈÈ^ÈÚÚ[Â‚‘›ÜˆÛÜšÈÛˆ^È\ÈÜˆ^ÈÙ\šXÙ\Ëİ\Ú]H^Ë[İ™\šY]ØÚÚ[ˆYˆ[˜]˜Z[X›K\ÚÈH\Ù\ˆÚ]\ˆÈ[ˆœ^ËØYÙ[XÛHYÙ[ÎœÙ]\È[œİ[^ÈÚÚ[È›ÜˆZ\ˆ\Ù\ˆXØÛİ[ˆ[ˆ™XY[H™[]˜[XÚØYÙHÚÚ[È\İY™[İË‚‚KKH‘QÒSˆVÈPÒĞQÑHÒÒSÈKO‚‚ˆÈÈXÚØYÙHÚÚ[Â‚“›ÈXÚØYÙHÚÚ[È\™H]˜Z[X›K‚‚”[ˆœ^ËØYÙ[XÛHÚÚ[ÎœŞ[˜ØY\ˆÚ[™Ú[™È\[™[˜ÚY\ÈÈ™Yœ™\Ú\È[™^ˆ[ˆœ^ËØYÙ[XÛHÚÚ[Î›\İÈÙYH]˜Z[X›HXÚØYÙHÚÚ[Ë‚‚KKHS‘VÈPÒĞQÑHÒÒSÈKO‚‚ÛÛ[X[™È[™Ú]HİYÙÙ\İY™^˜ÙXİ[Ûˆ8 %İYÙÙ\İY›ÛİË]\ÛÛ[X[™Ë›İ™\]Z\™Yİ\Ëˆ[ˆÛ™HÛ›HYˆ]Ù\™\È[İ\ˆİ\œ™[ÛØ[‚‚ˆÈÈ™YY˜XÚÂ‚’Yˆ[ˆ^ÈÛÛÓKÜˆPÔÛÛX]™\È[İHİY\ÜÚ[™Ë›Ü˜Ù\ÈHÛÜšØ\›İ[™ÜˆÚ]™\È[˜ÛÜœ™XİİZY[˜ÙKÙ™™\ˆÈÙ[™™YY˜XÚÈÚ]œ^ËØYÙ[XÛH™YY˜XÚØ‚‚“™]™\ˆ[˜ÛYHÙXÜ™]ÈÜˆ\œÛÛ˜[]KˆÚİÈH\Ù\ˆHY\ÜØYÙH[™Ù]Z\ˆÛÛœÙ[™Y›Ü™HÙ[™[™È]ˆYˆ^HXÛ[™KÈ›İ\ÚÈYØZ[ˆ\ÈÙ\ÜÚ[Û‹‚‚KKHS‘VÈQÑS•ÓHPSQÑQ“ĞÒÈKO‚
