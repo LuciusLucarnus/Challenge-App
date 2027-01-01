@@ -1,4 +1,5 @@
 import { ReminderSyncPayload } from './reminderTime';
+
 export {
   DEFAULT_REMINDER_TIME,
   isValidReminderTime,

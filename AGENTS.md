@@ -72,7 +72,7 @@ Run `npx @expo/agent-cli skills:sync` after changing dependencies to refresh thi
 
 <!-- END EXPO PACKAGE SKILLS -->
 
-Commands end with a `Suggested next:` section — suggested follow-up commands, not required steps. Run one only if it serves your current goal.
+Commands end with a `Suggested next:` section — suggested follow-up commands, not required steps. Run one only when it serves your current goal.
 
 ## Feedback
 
