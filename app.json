@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Duell",
+    "slug": "duell",
+    "scheme": ["duell", "challengeapp"],
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0A0B0D",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0B0D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      "expo-notifications",
+      "expo-system-ui",
+      "expo-video",
+      "./plugins/withCameraFeature",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Duell greift auf deine Kamera zu, damit du deinen täglichen Clip aufnehmen kannst.",
+          "microphonePermission": "Duell greift auf dein Mikrofon zu, damit du deinen Clips Ton bekommen.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0A0B0D",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Duell greift auf deine Fotos und Videos zu, damit du Beweise anhängen kannst.",
+          "cameraPermission": "Duell greift auf deine Kamera zu, damit du Beweis-Fotos und -Videos aufnehmen kannst.",
+          "microphonePermission": "Duell greift auf dein Mikrofon zu, damit du Beweis-Videos mit Ton aufnehmen kannst."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
